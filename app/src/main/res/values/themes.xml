@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KamakiriOtoko" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF07060A</item>
+        <item name="android:statusBarColor">#FF07060A</item>
+        <item name="android:navigationBarColor">#FF07060A</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
